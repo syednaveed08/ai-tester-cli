@@ -1,0 +1,20 @@
+{
+  "name": "Httpbin GET",
+  "baseUrl": "https://httpbin.org",
+  "endpoint": "/get",
+  "method": "GET",
+  "response": {
+    "status": 200,
+    "schema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "required": ["url"],
+      "properties": {
+        "url": { "type": "string" },
+        "args": { "type": "object" },
+        "headers": { "type": "object" },
+        "origin": { "type": "string" }
+      }
+    }
+  }
+}

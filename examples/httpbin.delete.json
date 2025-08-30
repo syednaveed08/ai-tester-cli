@@ -1,0 +1,16 @@
+{
+  "name": "Httpbin DELETE",
+  "baseUrl": "https://httpbin.org",
+  "endpoint": "/delete",
+  "method": "DELETE",
+  "response": {
+    "status": 200,
+    "schema": {
+      "type": "object",
+      "required": ["url"],
+      "properties": {
+        "url": { "type": "string" }
+      }
+    }
+  }
+}

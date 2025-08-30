@@ -1,0 +1,27 @@
+{
+  "name": "Httpbin PUT",
+  "baseUrl": "https://httpbin.org",
+  "endpoint": "/put",
+  "method": "PUT",
+  "request": {
+    "headers": { "Content-Type": "application/json" },
+    "schema": {
+      "type": "object",
+      "required": ["id", "status"],
+      "properties": {
+        "id": { "type": "string", "format": "uuid" },
+        "status": { "type": "string", "enum": ["active", "inactive"] }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "schema": {
+      "type": "object",
+      "required": ["json"],
+      "properties": {
+        "json": { "type": "object" }
+      }
+    }
+  }
+}

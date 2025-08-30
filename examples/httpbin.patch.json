@@ -1,0 +1,26 @@
+{
+  "name": "Httpbin PATCH",
+  "baseUrl": "https://httpbin.org",
+  "endpoint": "/patch",
+  "method": "PATCH",
+  "request": {
+    "headers": { "Content-Type": "application/json" },
+    "schema": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": { "type": "string", "enum": ["active", "inactive"] }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "schema": {
+      "type": "object",
+      "required": ["json"],
+      "properties": {
+        "json": { "type": "object" }
+      }
+    }
+  }
+}
